@@ -1,0 +1,27 @@
+[submodule "cs111"]
+	path = cs111
+	url = https://github.com/shaynesidman/cs111.git
+[submodule "cs170"]
+	path = cs170
+	url = https://github.com/shaynesidman/cs170.git
+[submodule "cs117"]
+	path = cs117
+	url = https://github.com/shaynesidman/cs117.git
+[submodule "cs121"]
+	path = cs121
+	url = https://github.com/shaynesidman/cs121.git
+[submodule "cs11"]
+	path = cs11
+	url = https://github.com/shaynesidman/cs11.git
+[submodule "cs105"]
+	path = cs105
+	url = https://github.com/shaynesidman/cs105.git
+[submodule "cs119"]
+	path = cs119
+	url = https://github.com/shaynesidman/cs119.git
+[submodule "cs15"]
+	path = cs15
+	url = https://github.com/shaynesidman/cs15.git
+[submodule "cs40"]
+	path = cs40
+	url = https://github.com/shaynesidman/cs40.git
